@@ -19,7 +19,7 @@
 
 I design and build interactive games, custom game modifications, and automated Discord bot systems. Alongside development, I work on quality assurance and game testing — identifying edge cases, balancing gameplay mechanics, and documenting reproducible issues.
 
-Currently developing **[Paleo-Nexus](https://github.com/DestCHN/Paleo-Nexus)**, a collaborative simulation and game project.
+Currently working on a custom **Discord bot** and an **original game project**. You can follow our **[Discord server](https://discord.gg/a63dwh6fyt)** for updates and announcements.
 
 ---
 
